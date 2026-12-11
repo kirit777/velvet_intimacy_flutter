@@ -9,6 +9,8 @@
 	<key>CFBundleDisplayName</key>
 	<string>Velvet Intimacy</string>
 	<key>CFBundleExecutable</key>
+	<key>NSFaceIDUsageDescription</key>
+<string>Unlock Velvet privately with Face ID.</string>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
 	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
